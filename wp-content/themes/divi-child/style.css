@@ -486,3 +486,10 @@ Text Domain:  divi-child
 		grid-template-columns: 1fr;
 	}
 }
+
+/* --- Image avec légende : sans le cadre ni le fond gris de Divi (.wp-caption) --- */
+.entry-content .wp-caption {
+	border: 0;
+	background-color: transparent;
+	padding: 0;
+}
